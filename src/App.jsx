@@ -1,4 +1,4 @@
-import KgButton from "./KgButton";
+import {KgButton} from "./KgButton";
 
 
 function App(){
