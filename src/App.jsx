@@ -1,4 +1,6 @@
 import {KgButton} from "./KgButton";
+import Hello from "./hello";
+
 
 
 function App(){
@@ -7,6 +9,7 @@ function App(){
   This is my first react app
   </h1>
   <KgButton></KgButton>
+  <Hello></Hello>
   </div>
   
  
